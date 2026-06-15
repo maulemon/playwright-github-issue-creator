@@ -31,14 +31,14 @@
   },
   "homepage": "https://github.com/estruyf/playwright-github-issue-creator#readme",
   "devDependencies": {
-    "@tsconfig/recommended": "^1.0.7",
-    "@types/node": "^20.14.10",
-    "@vercel/ncc": "^0.38.1",
-    "typescript": "^5.5.3"
+    "@tsconfig/recommended": "^1.0.13",
+    "@types/node": "^25.9.3",
+    "@vercel/ncc": "^0.44.0",
+    "typescript": "^6.0.3"
   },
   "dependencies": {
-    "@actions/core": "^1.10.1",
-    "@actions/github": "^6.0.0",
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1",
     "ansi-to-html": "^0.7.2"
   }
 }
